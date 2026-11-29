@@ -12,4 +12,10 @@ Personal portfolio website of Livio Clayhans, Information Management student at 
 - **DailyCek** — 手遊每日任務提醒 Android App (Java) · [Repo](https://github.com/LivioCH/dailycheck)
 
 ## 技術 / Tech
-Single-file static site: HTML, Tailwind CSS (CDN), vanilla JavaScript.
+Static site: plain HTML, CSS and vanilla JavaScript (no framework).
+
+- `index.html` — page layout and text (繁中 + English via `data-en`)
+- `assets/style.css` — styles
+- `assets/projects.js` — project data (edit project text here)
+- `assets/main.js` — cards, popup, language switch
+- `assets/img/` — photos and screenshots
