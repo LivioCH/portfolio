@@ -151,6 +151,18 @@ h1, h2, h3, h4, p, ul, dl, dd, figure { margin: 0; }
 .job ul { padding-left: 1.1em; font-size: 15px; }
 .job li::marker { color: var(--accent); }
 
+.detail { font-size: 14.5px; }
+.sub-title {
+  font: 500 12px var(--mono) !important;
+  text-transform: uppercase; letter-spacing: .08em;
+  color: var(--accent);
+  margin: 36px 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.sub-title + .job { padding-top: 16px; }
+.job:has(+ .sub-title) { border-bottom: 0; }
+
 /* why */
 .why { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
 .why h3 { margin-bottom: 4px; }
